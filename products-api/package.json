@@ -1,0 +1,9 @@
+{
+  "name": "products-api",
+  "version": "1.0.0",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.21.1",
+    "better-sqlite3": "^11.5.0"
+  }
+}
